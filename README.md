@@ -15,16 +15,23 @@ Antrenman, beslenme ve toparlanma takibi. Tek HTML dosyası — build yok, npm y
 
 ## Programlar
 
-Uygulamada 6 hazır program şablonu var (**Antrenman → Hazır Program Yükle**). Bunlardan biri iş yerinde öğle arasında uygulanmak üzere ayrıca tasarlandı:
+Uygulamada 4 hazır program var (**Antrenman → Hazır Program Yükle**). Her biri günde 5 ana hareket + 1 kısa bitiriş; yükleme ekranı her programın haftalık hacim kontrolünü gösterir.
 
-- **[Öğle Arası 3 Gün — Salı / Çarşamba / Cuma](program/ogle-arasi-3-gun.md)** — 1 saatlik pencerede ~50 dk, antagonist süpersetlerle, her kas 2x/hafta. Gerekçeleri ve kaynakları dokümanda.
+- **[FORGE Esnek 3+1 (Önerilen)](program/forge-esnek-3-1.md)** — Pzt/Sal/Per çekirdek + Cuma bonus. 3 gün gitsen de tüm kaslar hedef bandında; 4. gün ek hacim.
+- **Üst / Alt (4 gün)** — sabit 4 gün gidilen haftalar için.
+- **Tam Vücut (3 gün)** — Pzt/Çar/Cum gibi araya dinlenme koyabildiğin haftalar için.
+- **Yoğun Hafta — 2 Gün Minimum** — kazanımları korumak için.
 
-- **Egzersiz düzenleme** — gün başlığındaki ✏️ ile hareket ekle / çıkar / sırala. Ekleme ekranında 237 hareketlik kütüphane, ekipman ve kas grubu filtreleri, geçmiş seans sayısı ve o kasın programdaki toplam set sayısı görünür; listede olmayan bir hareketi özel isimle de ekleyebilirsin.
-- **Bu hafta ne yapmalısın** — antrenman ekranının üstünde direktif paneli: blok haftası ve deload zamanlaması, devamlılık (kaç gün yapıldı), hafta tamamlandığında kas grubu hacminin hedef bandına göre eksik/fazla uyarısı.
-- **Ağırlık önerisi** — LOG ekranı, son seansın kaydından tahmini 1RM çıkarıp bir sonraki ağırlık ve tekrarı hesaplar ve alanları hazır doldurur.
-- **Plaka ve ısınma** — LOG ekranında barbell hareketleri için tek tarafa dizilecek plakalar, her hareket için ısınma rampası.
-- **⇄ Yerinde değiştirme** — istasyon doluysa hareketin yanındaki ⇄ ile aynı kas grubundan başka bir harekete geç; sıra ve set/tekrar reçetesi korunur.
-- **Yedekleme** — yeni seans varsa ve son yedeğin üzerinden 2 gün geçtiyse (ya da 3 seans yedeksiz kaldıysa) antrenman ekranının üstünde tek dokunuşluk **YEDEKLE** butonu çıkar; JSON telefona iner, sayaç sıfırlanır.
+## Özellikler
+
+- **Set bazlı kayıt + çift ilerleme** — LOG ekranında her set ayrı satır (kg / tekrar / RIR). Uygulama geçen seansa göre her setin hedefini yazar: *tekrar biriktir*, *ağırlık artır* (tüm setler aralığın tepesinde), *aynı ağırlık* ya da *%10 geri çekil* (2 seans aralık altı). ✓ ile hedefi tek dokunuşta işaretlersin. Hareket kartında bir sonraki plan görünür.
+- **Deload** — 5 antrenman haftası birikince ya da 2+ harekette takılma olunca önerilir; başlatınca LOG ekranı set sayısını yarıya indirir.
+- **Vücut haritası** — 15 bölge (ön/yan/arka omuz, trapez, ön kol, bel dahil). Yardımcı kaslar yarım set sayılır (bench 1 set = göğüs 1 + triceps ½ + ön omuz ½). Kasa dokununca o haftaki setlerin hangi hareketlerden geldiği görünür.
+- **AI Program Üretici** — kısıtlarına göre program yazar, uygulama haftalık hacmi kontrol eder ve gerekirse bir kez düzelttirir; yüklemeden önce önizlersin.
+- **Egzersiz düzenleme** — gün başlığındaki ✏️ ile hareket ekle / çıkar / sırala. 237 hareketlik kütüphane.
+- **⇄ Yerinde değiştirme** — istasyon doluysa aynı kas grubundan başka harekete geç; reçete korunur.
+- **Plaka ve ısınma** — LOG ekranında barbell için tek tarafa dizilecek plakalar ve ısınma rampası.
+- **Yedekleme** — yeni seans varsa ve son yedeğin üzerinden 2 gün geçtiyse antrenman ekranında **YEDEKLE** butonu çıkar.
 
 ## Telefona kurma
 
