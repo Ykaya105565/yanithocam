@@ -1,4 +1,4 @@
-const CACHE = 'forge-v2';
+const CACHE = 'forge-v3';
 const ASSETS = [
   './',
   './index.html',
@@ -34,13 +34,16 @@ self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   if (new URL(e.request.url).origin !== location.origin) return;
 
-  // HTML için önce ağ: güncelleme anında gelsin, çevrimdışıysa cache'ten aç
+  // HTML için önce ağ (tarayıcı önbelleğini de atlayarak): güncelleme anında gelsin,
+  // çevrimdışıysa cache'ten aç
   if (e.request.mode === 'navigate') {
     e.respondWith(
-      fetch(e.request)
+      fetch(new Request(e.request.url, { cache: 'no-cache', credentials: 'same-origin', redirect: 'manual' }))
         .then(r => {
-          const copy = r.clone();
-          caches.open(CACHE).then(c => c.put(e.request, copy));
+          if (r.ok) {
+            const copy = r.clone();
+            caches.open(CACHE).then(c => c.put(e.request, copy));
+          }
           return r;
         })
         .catch(() => caches.match(e.request).then(r => r || caches.match('./index.html')))
