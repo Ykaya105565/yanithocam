@@ -33,6 +33,9 @@ Uygulamada 4 hazır program var (**Antrenman → Hazır Program Yükle**). Her b
 - **Plaka ve ısınma** — LOG ekranında barbell için tek tarafa dizilecek plakalar ve ısınma rampası.
 - **Yazarak ekle** — Beslenme sekmesinde "6 ceviz, 2 yumurta, 1 kase yoğurt" yaz → HESAPLA. ~120 Türk mutfağı besini yerel tablodan anında hesaplanır (adet / dilim / kaşık / bardak / gram); tabloda olmayanı AI hesaplar ve telefonda hatırlar. Miktarı −/+ ile değiştirip tek dokunuşla güne eklersin.
 - **Fotoğrafla analiz** — fotoğraf gönderilmeden önce ~1568 px'e küçültülür (8-15 MB → ~0,5 MB); hata olursa ekranda sebebi yazar, 90 sn'de yanıt gelmezse durur.
+- **Tek hedef** — ⚙️ Ayarlar → Hedef: Yağsız kas / Recomp / Yağ yakımı / Koruma. Kalori hedefi, kilo trendi yorumu, AI koç ve program üretici bu hedefe göre çalışır.
+- **Kendini ayarlayan kalori hedefi** — başta formülle (Mifflin-St Jeor × 1,55) başlar; tam kayıtlı günler ve Ölçüler'deki tartılar biriktikçe gerçek ihtiyacını yediklerinden ve kilo eğiliminden hesaplar. Yağsız kas hedefinde haftada +0,1–0,25 kg (ayda ~0,5–1 kg) hedeflenir; bel çevresi kiloyla birlikte artarsa fazla kendiliğinden azalır. Makrolar kaloriyle tutarlı: protein 2,2 g/kg, yağ ≥0,8 g/kg (~%25), kalan karbonhidrat.
+- **Bulut yedek (JSONBin)** — ⚙️ Ayarlar → anahtarı yapıştır → BAĞLAN. Veri sıkıştırılıp özel kayıtlara yazılır, değişiklik olunca en fazla 3 saatte bir otomatik yedeklenir (uygulamadan çıkınca 30 dk). Yeni telefonda anahtar + yedek kimliği ile geri yüklenir. Fotoğraflar buluta gitmez.
 - **Yedekleme** — yeni seans varsa ve son yedeğin üzerinden 2 gün geçtiyse antrenman ekranında **YEDEKLE** butonu çıkar.
 
 ## Telefona kurma
