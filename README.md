@@ -31,6 +31,8 @@ Uygulamada 4 hazır program var (**Antrenman → Hazır Program Yükle**). Her b
 - **Egzersiz düzenleme** — gün başlığındaki ✏️ ile hareket ekle / çıkar / sırala. 237 hareketlik kütüphane.
 - **⇄ Yerinde değiştirme** — istasyon doluysa aynı kas grubundan başka harekete geç; reçete korunur.
 - **Plaka ve ısınma** — LOG ekranında barbell için tek tarafa dizilecek plakalar ve ısınma rampası.
+- **Yazarak ekle** — Beslenme sekmesinde "6 ceviz, 2 yumurta, 1 kase yoğurt" yaz → HESAPLA. ~120 Türk mutfağı besini yerel tablodan anında hesaplanır (adet / dilim / kaşık / bardak / gram); tabloda olmayanı AI hesaplar ve telefonda hatırlar. Miktarı −/+ ile değiştirip tek dokunuşla güne eklersin.
+- **Fotoğrafla analiz** — fotoğraf gönderilmeden önce ~1568 px'e küçültülür (8-15 MB → ~0,5 MB); hata olursa ekranda sebebi yazar, 90 sn'de yanıt gelmezse durur.
 - **Yedekleme** — yeni seans varsa ve son yedeğin üzerinden 2 gün geçtiyse antrenman ekranında **YEDEKLE** butonu çıkar.
 
 ## Telefona kurma
